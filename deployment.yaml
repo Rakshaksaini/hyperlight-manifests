@@ -36,3 +36,4 @@ spec:
     - protocol: TCP
       port: 80
       targetPort: 80
+# Last delivery sync: 4ec6953d85c496c1a82fdf05e1a8693cb198700b
